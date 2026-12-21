@@ -72,6 +72,12 @@ const TECH_ICONS = {
   git: { icon: FaGitAlt, color: 'text-rose-400', ring: 'border-rose-400/25 bg-rose-400/10' },
   github: { icon: FaGithub, color: 'text-white', ring: 'border-white/20 bg-white/10' },
   vscode: { icon: Code2, color: 'text-sky-400', ring: 'border-sky-400/25 bg-sky-400/10' },
+  intellij: { icon: Code2, color: 'text-orange-300', ring: 'border-orange-300/25 bg-orange-300/10' },
+  postman: { icon: Webhook, color: 'text-orange-400', ring: 'border-orange-400/25 bg-orange-400/10' },
+  compass: { icon: Database, color: 'text-emerald-300', ring: 'border-emerald-300/25 bg-emerald-300/10' },
+  docker: { icon: Server, color: 'text-sky-300', ring: 'border-sky-300/25 bg-sky-300/10' },
+  vercel: { icon: Layers, color: 'text-white', ring: 'border-white/20 bg-white/10' },
+  render: { icon: Network, color: 'text-[#A78BFA]', ring: 'border-[#8B5CF6]/30 bg-[#8B5CF6]/12' },
 }
 
 const FILTER_TABS = [

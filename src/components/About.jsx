@@ -105,7 +105,7 @@ export function About() {
 
             <div className="relative z-10 mt-6 rounded-2xl border border-dashed border-white/12 bg-[#0B0B15]/75 p-4">
               <p className="font-mono text-[11px] tracking-wide text-[#A78BFA] uppercase">
-                Placeholder Detail
+                {aboutContent.education.noteLabel}
               </p>
               <p className="mt-1.5 text-sm leading-relaxed text-[#A1A1B5]">
                 {aboutContent.education.note}

@@ -21,8 +21,8 @@ export const personalInfo = {
   availabilityText: 'NIT Patna · Open to learning & collaborations',
   profileImageUrl: '', // Optional: import a local photo or set a path in /public
   profileImageAlt: 'Profile image placeholder for Nikhil Kumar',
-  email: 'your.email@example.com', // Placeholder — replace with your real email
-  emailIsPlaceholder: true,
+  email: 'nikhilll1907@gmail.com',
+  emailIsPlaceholder: false,
   social: {
     github: {
       label: 'GitHub',
@@ -71,16 +71,18 @@ export const aboutContent = {
   aboutMe: {
     title: 'About Me',
     paragraphs: [
-      "I'm Nikhil Kumar, a student developer at NIT Patna focused on Data Structures and Algorithms with Java, backend engineering, and building AI-powered applications.",
-      'I care deeply about structured problem-solving, clean software architecture, and turning core computer science concepts into reliable, practical software — with React and JavaScript supporting my work on the frontend.',
+      "I'm Nikhil Kumar, a B.Tech undergrad at NIT Patna building full-stack web apps, backend APIs, and AI-assisted tools—grounded in Java and Data Structures & Algorithms.",
+      'I focus on turning complex workflows into responsive, reliable software—from realtime WebSocket communication and Node.js services to interactive React interfaces.',
     ],
-    tags: ['Java & DSA', 'Backend Engineering', 'AI Applications'],
+    tags: ['NIT Patna', 'Java & Node.js', 'React & JavaScript', 'Open to Internships'],
   },
   education: {
-    title: 'Education',
+    title: 'EDUCATION · IN PROGRESS',
     institution: 'NIT Patna',
-    subtitle: 'National Institute of Technology Patna',
-    note: 'Add your degree, branch, and expected graduation year here when ready.',
+    subtitle: 'B.Tech, Mechanical Engineering (Expected 2029)',
+    noteLabel: 'FOCUS & COURSEWORK',
+    note:
+      'Undergraduate coursework alongside self-directed software engineering, data structures, and full-stack projects.',
   },
   languages: {
     title: 'Core Languages',
@@ -161,12 +163,12 @@ export const skillCategories = [
     description: 'Server-side engineering foundations paired with modern LLM-powered application workflows.',
     accent: 'blue',
     items: [
-      { name: 'Backend Development', iconKey: 'backend', mode: 'core' },
+      { name: 'Node.js & Express', iconKey: 'backend', mode: 'core' },
       { name: 'REST APIs', iconKey: 'api', mode: 'core' },
-      { name: 'Database Concepts', iconKey: 'database', mode: 'core' },
-      { name: 'LLM Integration', iconKey: 'llm', mode: 'exploring' },
-      { name: 'AI Application Development', iconKey: 'ai', mode: 'exploring' },
-      { name: 'Prompt Engineering', iconKey: 'prompt', mode: 'exploring' },
+      { name: 'MongoDB', iconKey: 'database', mode: 'core' },
+      { name: 'RAG', iconKey: 'llm', mode: 'exploring' },
+      { name: 'AI Applications', iconKey: 'ai', mode: 'exploring' },
+      { name: 'LangGraph Agents', iconKey: 'ai', mode: 'exploring' },
     ],
   },
   {
@@ -193,6 +195,12 @@ export const skillCategories = [
       { name: 'Git', iconKey: 'git', mode: 'core' },
       { name: 'GitHub', iconKey: 'github', mode: 'core' },
       { name: 'VS Code', iconKey: 'vscode', mode: 'core' },
+      { name: 'IntelliJ IDEA', iconKey: 'intellij', mode: 'core' },
+      { name: 'Postman', iconKey: 'postman', mode: 'core' },
+      { name: 'MongoDB Compass', iconKey: 'compass', mode: 'core' },
+      { name: 'Docker', iconKey: 'docker', mode: 'core' },
+      { name: 'Vercel', iconKey: 'vercel', mode: 'core' },
+      { name: 'Render', iconKey: 'render', mode: 'core' },
     ],
   },
 ]
@@ -203,33 +211,31 @@ export const backendAiFocus = {
   description:
     'Key engineering areas I am actively studying, practicing, and exploring through coursework and personal builds.',
   backend: {
-    title: 'Backend Engineering',
-    badge: 'Learning & Building',
+    title: 'Backend & Data Systems',
+    badge: 'Core',
     summary:
       'Focused on designing clean server-side logic, structured APIs, and dependable data layers that power real software.',
     topics: [
-      'REST API development',
-      'Server-side programming',
-      'Database concepts',
-      'Authentication',
-      'System design',
-      'Data management',
-      'Backend architecture',
+      'API Design & Auth',
+      'Relational & NoSQL',
+      'Caching & Queues',
+      'Realtime (WebSockets)',
+      'System Reliability',
+      'Schema Modeling',
     ],
   },
   ai: {
-    title: 'AI-Powered Applications',
-    badge: 'Actively Exploring',
+    title: 'Applied AI & LLM Systems',
+    badge: 'Shipping',
     summary:
-      'Exploring how Large Language Models can be integrated thoughtfully into interactive, context-aware software workflows.',
+      'Applied AI and LLM workflows for retrieval, tool use, structured outputs, and reliable context-aware experiences.',
     topics: [
-      'Large Language Models',
-      'LLM API integration',
-      'Prompt engineering',
-      'Conversational AI',
-      'AI agents',
-      'Memory and context management',
-      'Agentic workflows',
+      'RAG & Retrieval',
+      'Tool / Function Calling',
+      'Structured Outputs',
+      'Evals & Guardrails',
+      'Context & Memory',
+      'Streaming UX',
     ],
   },
 }
