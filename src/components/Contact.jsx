@@ -231,7 +231,7 @@ export function Contact({ onPlaceholderAction }) {
                       >
                         <Icon className="h-5 w-5" aria-hidden="true" />
                       </span>
-                      <div className="min-w-0">
+                      <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-2">
                           <span className="font-display text-base font-bold text-white">
                             {social.label}
@@ -249,7 +249,7 @@ export function Contact({ onPlaceholderAction }) {
                     </div>
 
                     <ArrowUpRight
-                      className="h-5 w-5 shrink-0 text-[#A1A1B5] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white"
+                      className="h-5 w-5 shrink-0 ml-3 text-[#A1A1B5] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white"
                       aria-hidden="true"
                     />
                   </a>
