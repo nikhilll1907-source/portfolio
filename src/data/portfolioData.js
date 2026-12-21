@@ -17,7 +17,7 @@ export const personalInfo = {
   headlineBottom: 'Building Intelligent Systems.',
   intro: "Hi, I'm Nikhil Kumar.",
   bioShort:
-    "I'm Nikhil Kumar, a developer passionate about Data Structures and Algorithms, backend engineering and building AI-powered applications.",
+    'A developer passionate about Data Structures and Algorithms, backend engineering and building AI-powered applications.',
   availabilityText: 'NIT Patna · Open to learning & collaborations',
   profileImageUrl: '/profile.jpg',
   profileImageAlt: 'Profile image placeholder for Nikhil Kumar',

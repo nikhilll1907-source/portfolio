@@ -78,7 +78,7 @@ function ProfileTiltCard({ ambientPaused }) {
       </div>
 
       <div
-        className={`pointer-events-none absolute -right-4 -bottom-4 z-20 hidden items-center gap-2 rounded-2xl border border-[#3B82F6]/35 bg-[#11111D]/90 px-3.5 py-2 shadow-xl shadow-black/50 backdrop-blur-md sm:flex ${
+        className={`pointer-events-none absolute -right-4 -bottom-10 z-20 hidden items-center gap-2 rounded-2xl border border-[#3B82F6]/35 bg-[#11111D]/90 px-3.5 py-2 shadow-xl shadow-black/50 backdrop-blur-md sm:flex ${
           !ambientPaused ? 'animate-float-delayed' : ''
         }`}
         aria-hidden="true"
@@ -141,7 +141,7 @@ function ProfileTiltCard({ ambientPaused }) {
               <img
                 src={personalInfo.profileImageUrl}
                 alt={personalInfo.profileImageAlt}
-                className="w-full h-full object-cover object-top"
+                className="w-full h-full object-cover object-top brightness-95 contrast-105"
                 onError={() => setImageFailed(true)}
               />
             ) : (
@@ -193,11 +193,11 @@ function ProfileTiltCard({ ambientPaused }) {
               </h2>
               <p className="text-sm text-[#A1A1B5]">{personalInfo.role}</p>
             </div>
-            <div className="flex flex-wrap justify-end gap-1.5">
+            <div className="flex shrink-0 flex-nowrap justify-end gap-1">
               {['Java', 'DSA', 'Backend', 'AI'].map((tag) => (
                 <span
                   key={tag}
-                  className="rounded-lg border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-[#D4D4E4]"
+                  className="rounded-lg border border-white/10 bg-white/[0.04] px-2 py-1 font-mono text-[11px] whitespace-nowrap text-[#D4D4E4]"
                 >
                   {tag}
                 </span>
