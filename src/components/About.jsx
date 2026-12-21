@@ -1,5 +1,7 @@
 import {
   BrainCircuit,
+  BookOpen,
+  Blocks,
   Code2,
   Compass,
   Database,
@@ -7,8 +9,8 @@ import {
   Heart,
   Layers,
   Quote,
-  Sparkles,
   TerminalSquare,
+  Trophy,
   UserRound,
 } from 'lucide-react'
 import { FaJava, FaJs, FaPython } from 'react-icons/fa6'
@@ -24,6 +26,13 @@ const LANGUAGE_ICONS = {
 }
 
 const INTEREST_ICONS = [TerminalSquare, Layers, Code2, BrainCircuit]
+
+const PERSONAL_INTEREST_ICONS = {
+  Cricket: Trophy,
+  'Software Architecture': Blocks,
+  'Problem Solving': Code2,
+  'Continuous Learning': BookOpen,
+}
 
 export function About() {
   return (
@@ -254,15 +263,18 @@ export function About() {
             </div>
 
             <div className="flex flex-wrap gap-2">
-              {aboutContent.personalInterests.items.map((item) => (
-                <span
-                  key={item}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-[#0C0C17]/80 px-3 py-1.5 text-xs font-medium text-[#D4D4E4]"
-                >
-                  <Sparkles className="h-3 w-3 text-[#60A5FA]" aria-hidden="true" />
-                  {item}
-                </span>
-              ))}
+              {aboutContent.personalInterests.items.map((item) => {
+                const Icon = PERSONAL_INTEREST_ICONS[item] ?? BookOpen
+                return (
+                  <span
+                    key={item}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-[#0C0C17]/80 px-3 py-1.5 text-xs font-medium text-[#D4D4E4]"
+                  >
+                    <Icon className="h-3 w-3 text-[#60A5FA]" aria-hidden="true" />
+                    {item}
+                  </span>
+                )
+              })}
             </div>
           </BentoCard>
         </BentoGrid>

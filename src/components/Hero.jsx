@@ -33,6 +33,7 @@ const PARTICLES = [
 function ProfileTiltCard({ ambientPaused }) {
   const cardRef = useRef(null)
   const shouldReduceMotion = useReducedMotion()
+  const [imageFailed, setImageFailed] = useState(false)
 
   const pointerX = useMotionValue(0.5)
   const pointerY = useMotionValue(0.5)
@@ -134,13 +135,14 @@ function ProfileTiltCard({ ambientPaused }) {
             </span>
           </div>
 
-          {/* Profile Image Placeholder */}
+          {/* Profile Image */}
           <div className="relative aspect-[4/4.2] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0B0B15]">
-            {personalInfo.profileImageUrl ? (
+            {personalInfo.profileImageUrl && !imageFailed ? (
               <img
                 src={personalInfo.profileImageUrl}
                 alt={personalInfo.profileImageAlt}
-                className="h-full w-full object-cover"
+                className="w-full h-full object-cover object-top"
+                onError={() => setImageFailed(true)}
               />
             ) : (
               <div className="relative flex h-full w-full flex-col items-center justify-center p-6 text-center">

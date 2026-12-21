@@ -152,7 +152,7 @@ export function LeetCodeStats() {
           <SectionHeader
             eyebrow="LeetCode"
             title="Consistent problem solving."
-            description={`Live public snapshot for ${personalInfo.leetcodeUsername}, synced automatically every 12 hours via GitHub Actions — never hardcoded.`}
+            description="Auto-synced public profile stats so counts stay current."
           />
 
           <div className="mb-10 flex flex-wrap items-center gap-3 sm:mb-12">

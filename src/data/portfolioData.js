@@ -19,7 +19,7 @@ export const personalInfo = {
   bioShort:
     "I'm Nikhil Kumar, a developer passionate about Data Structures and Algorithms, backend engineering and building AI-powered applications.",
   availabilityText: 'NIT Patna · Open to learning & collaborations',
-  profileImageUrl: '', // Optional: import a local photo or set a path in /public
+  profileImageUrl: '/profile.jpg',
   profileImageAlt: 'Profile image placeholder for Nikhil Kumar',
   email: 'nikhilll1907@gmail.com',
   emailIsPlaceholder: false,
@@ -120,7 +120,7 @@ export const aboutContent = {
     ],
   },
   philosophy: {
-    title: 'Developer Philosophy',
+    title: 'My Philosophy',
     quote: 'Strong fundamentals make every system easier to build.',
     description:
       'Whether solving a hard algorithmic problem in Java or architecting an AI-assisted backend workflow, I prioritize clear logic, thoughtful trade-offs, and steady execution over shortcuts.',
@@ -128,12 +128,12 @@ export const aboutContent = {
   personalInterests: {
     title: 'Beyond Code',
     description:
-      'This slot is ready for your personal interests outside software — customize it with the books, sports, hobbies, or topics you enjoy.',
+      'Outside of day-to-day coding, I recharge with cricket and keep a habit of structured problem-solving, systems thinking, and continuous learning.',
     items: [
-      'Problem Solving',
+      'Cricket',
       'Software Architecture',
-      'Reading About AI',
-      'Placeholder Hobby',
+      'Problem Solving',
+      'Continuous Learning',
     ],
   },
 }
@@ -141,18 +141,17 @@ export const aboutContent = {
 export const skillCategories = [
   {
     id: 'dsa-programming',
-    title: 'DSA & Programming',
+    title: 'DSA',
     statusLabel: 'Core Focus',
     description: 'Primary problem-solving stack centered on Java and core algorithmic patterns.',
     accent: 'purple',
     items: [
-      { name: 'Java', iconKey: 'java', mode: 'core' },
-      { name: 'Data Structures', iconKey: 'structures', mode: 'core' },
-      { name: 'Algorithms', iconKey: 'algorithms', mode: 'core' },
       { name: 'Problem Solving', iconKey: 'solving', mode: 'core' },
+      { name: 'Data Structures', iconKey: 'structures', mode: 'core' },
+      { name: 'Trees & Graphs', iconKey: 'graphs', mode: 'core' },
       { name: 'Dynamic Programming', iconKey: 'dp', mode: 'core' },
-      { name: 'Trees', iconKey: 'trees', mode: 'core' },
-      { name: 'Graphs', iconKey: 'graphs', mode: 'core' },
+      { name: 'Recursion & Backtracking', iconKey: 'recursion', mode: 'core' },
+      { name: 'Complexity Analysis', iconKey: 'complexity', mode: 'core' },
     ],
   },
   {

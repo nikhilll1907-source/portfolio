@@ -55,9 +55,11 @@ const TECH_ICONS = {
   structures: { icon: Binary, color: 'text-[#C4B5FD]', ring: 'border-[#8B5CF6]/30 bg-[#8B5CF6]/12' },
   algorithms: { icon: Cpu, color: 'text-[#60A5FA]', ring: 'border-[#3B82F6]/30 bg-[#3B82F6]/12' },
   solving: { icon: Puzzle, color: 'text-emerald-300', ring: 'border-emerald-400/25 bg-emerald-400/10' },
-  dp: { icon: Layers, color: 'text-indigo-300', ring: 'border-indigo-400/25 bg-indigo-400/10' },
+  dp: { icon: Layers, color: 'text-[#A1A1B5]', ring: 'border-white/10 bg-white/5' },
   trees: { icon: GitFork, color: 'text-teal-300', ring: 'border-teal-400/25 bg-teal-400/10' },
   graphs: { icon: Network, color: 'text-[#A78BFA]', ring: 'border-[#8B5CF6]/30 bg-[#8B5CF6]/12' },
+  recursion: { icon: GitFork, color: 'text-teal-300', ring: 'border-teal-400/25 bg-teal-400/10' },
+  complexity: { icon: Cpu, color: 'text-[#60A5FA]', ring: 'border-[#3B82F6]/30 bg-[#3B82F6]/12' },
   backend: { icon: Server, color: 'text-[#60A5FA]', ring: 'border-[#3B82F6]/30 bg-[#3B82F6]/12' },
   api: { icon: Webhook, color: 'text-cyan-300', ring: 'border-cyan-400/25 bg-cyan-400/10' },
   database: { icon: Database, color: 'text-sky-300', ring: 'border-sky-400/25 bg-sky-400/10' },
@@ -183,12 +185,17 @@ export function Skills() {
                         const tech = TECH_ICONS[skill.iconKey]
                         const TechIcon = tech?.icon ?? Code2
                         const isExploring = skill.mode === 'exploring'
+                        const isDsa = category.id === 'dsa-programming'
                         return (
                           <motion.div
                             key={skill.name}
                             whileHover={{ y: -2 }}
                             transition={{ duration: 0.18 }}
-                            className="group flex items-center justify-between gap-2.5 rounded-2xl border border-white/8 bg-[#0B0B15]/80 px-3.5 py-3 transition-colors duration-200 hover:border-[#8B5CF6]/40 hover:bg-[#141425]"
+                            className={`group flex items-center justify-between gap-2.5 rounded-2xl border border-white/8 bg-[#0B0B15]/80 px-3.5 py-3 transition-colors duration-200 ${
+                              isDsa
+                                ? 'hover:border-white/16 hover:bg-[#131325]'
+                                : 'hover:border-[#8B5CF6]/40 hover:bg-[#141425]'
+                            }`}
                           >
                             <div className="flex min-w-0 items-center gap-3">
                               <span
