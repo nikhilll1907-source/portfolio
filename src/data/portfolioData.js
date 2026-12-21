@@ -62,7 +62,7 @@ export const heroInterests = [
   'Java & DSA',
   'Backend Engineering',
   'AI-Powered Applications',
-  'System Design & LLMs',
+  'System Design',
 ]
 
 export const aboutContent = {
@@ -87,7 +87,6 @@ export const aboutContent = {
   languages: {
     title: 'Core Languages',
     subtitle: 'Java leads my DSA & problem-solving work, supported by complementary tools.',
-    primary: 'Java',
     items: [
       { name: 'Java', role: 'Primary · DSA' },
       { name: 'MySQL', role: 'Databases' },

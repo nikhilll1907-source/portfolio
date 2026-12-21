@@ -135,15 +135,10 @@ export function About() {
               {aboutContent.languages.items.map((lang) => {
                 const meta = LANGUAGE_ICONS[lang.name]
                 const Icon = meta?.icon ?? Code2
-                const isPrimary = lang.name === aboutContent.languages.primary
                 return (
                   <div
                     key={lang.name}
-                    className={`group/lang flex items-center gap-3 rounded-2xl border px-3.5 py-3 transition-all duration-200 ${
-                      isPrimary
-                        ? 'border-[#8B5CF6]/45 bg-[#8B5CF6]/10 hover:bg-[#8B5CF6]/16'
-                        : 'border-white/8 bg-[#0C0C17]/80 hover:border-[#8B5CF6]/40 hover:bg-[#141425]'
-                    }`}
+                    className="group/lang flex items-center gap-3 rounded-2xl border border-white/8 bg-[#0C0C17]/80 px-3.5 py-3 transition-all duration-200 hover:border-[#8B5CF6]/40 hover:bg-[#141425]"
                   >
                     <span
                       className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border ${meta?.bg ?? 'border-white/10 bg-white/5'}`}
