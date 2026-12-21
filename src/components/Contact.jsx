@@ -92,9 +92,13 @@ export function Contact({ onPlaceholderAction }) {
   }
 
   return (
-    <section id="contact" tabIndex={-1} className="relative py-20 sm:py-24 lg:py-28">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <BentoCard className="relative overflow-hidden p-8 sm:p-12 lg:p-16">
+    <section
+      id="contact"
+      tabIndex={-1}
+      className="relative overflow-x-clip py-20 sm:py-24 lg:py-28"
+    >
+      <div className="mx-auto min-w-0 max-w-6xl px-4 sm:px-6">
+        <BentoCard className="relative min-w-0 overflow-hidden p-8 sm:p-12 lg:p-16">
           {/* Soft ambient backdrop inside closing card */}
           <div
             className="pointer-events-none absolute -top-24 left-1/4 h-72 w-72 rounded-full bg-[#8B5CF6]/20 blur-[100px]"
@@ -109,9 +113,9 @@ export function Contact({ onPlaceholderAction }) {
             aria-hidden="true"
           />
 
-          <div className="relative z-10 grid items-center gap-10 lg:grid-cols-12">
+          <div className="relative z-10 grid min-w-0 grid-cols-1 items-center gap-10 lg:grid-cols-2">
             {/* Headline & Intro */}
-            <div className="lg:col-span-7">
+            <div className="min-w-0">
               <span className="inline-flex items-center gap-2 rounded-full border border-[#8B5CF6]/30 bg-[#8B5CF6]/10 px-3.5 py-1 font-mono text-xs font-medium tracking-wider text-[#C4B5FD] uppercase">
                 <span
                   className="h-1.5 w-1.5 rounded-full bg-gradient-to-r from-[#8B5CF6] to-[#3B82F6]"
@@ -203,7 +207,7 @@ export function Contact({ onPlaceholderAction }) {
             </div>
 
             {/* Social Cards */}
-            <div className="flex flex-col gap-3.5 lg:col-span-5">
+            <div className="flex min-w-0 w-full flex-col gap-3.5">
               {[
                 { key: 'github', icon: FaGithub, accent: 'purple' },
                 { key: 'leetcode', icon: SiLeetcode, accent: 'amber' },
@@ -217,9 +221,9 @@ export function Contact({ onPlaceholderAction }) {
                     target={social.url ? '_blank' : undefined}
                     rel={social.url ? 'noopener noreferrer' : undefined}
                     onClick={handleSocialClick(key)}
-                    className="group flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-[#0B0B15]/80 p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#8B5CF6]/45 hover:bg-[#131325]"
+                    className="group flex w-full min-w-0 items-center justify-between gap-4 rounded-2xl border border-white/10 bg-[#0B0B15]/80 p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#8B5CF6]/45 hover:bg-[#131325]"
                   >
-                    <div className="flex min-w-0 items-center gap-4">
+                    <div className="flex min-w-0 flex-1 items-center gap-4">
                       <span
                         className={`inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border ${
                           accent === 'purple'
