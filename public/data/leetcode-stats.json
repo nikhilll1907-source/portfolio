@@ -1,25 +1,25 @@
 {
   "username": "Nikhil_kumar26",
   "profileUrl": "https://leetcode.com/u/Nikhil_kumar26/",
-  "totalSolved": 853,
-  "easySolved": 301,
+  "totalSolved": 854,
+  "easySolved": 302,
   "mediumSolved": 496,
   "hardSolved": 56,
   "totalQuestions": {
-    "all": 4151,
+    "all": 4152,
     "easy": 982,
     "medium": 2166,
-    "hard": 1003
+    "hard": 1004
   },
-  "ranking": 59908,
+  "ranking": 59745,
   "contestRating": 1656.5,
   "contestGlobalRanking": 159501,
   "contestsAttended": 36,
-  "javaSolved": 832,
+  "javaSolved": 833,
   "languageStats": [
     {
       "languageName": "Java",
-      "problemsSolved": 832
+      "problemsSolved": 833
     },
     {
       "languageName": "MySQL",
@@ -29,7 +29,6 @@
   "streak": 42,
   "totalActiveDays": 229,
   "submissionCalendar": {
-    "1766361600": 8,
     "1766448000": 5,
     "1766534400": 1,
     "1767052800": 1,
@@ -257,9 +256,17 @@
     "1797292800": 1,
     "1797465600": 3,
     "1797638400": 2,
-    "1797724800": 8
+    "1797724800": 8,
+    "1797897600": 1
   },
   "recentSubmissions": [
+    {
+      "id": "2222461574",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "titleSlug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "timestamp": 1797930753,
+      "lang": "java"
+    },
     {
       "id": "2221239427",
       "title": "Count Subarrays With Exactly Two Equal Endpoints",
@@ -322,15 +329,8 @@
       "titleSlug": "integer-to-roman",
       "timestamp": 1797501834,
       "lang": "java"
-    },
-    {
-      "id": "2217262571",
-      "title": "Find All Groups of Farmland",
-      "titleSlug": "find-all-groups-of-farmland",
-      "timestamp": 1797301293,
-      "lang": "java"
     }
   ],
-  "lastUpdated": "2026-12-21T16:01:08.485Z",
+  "lastUpdated": "2026-12-22T18:43:51.294Z",
   "source": "leetcode-graphql"
 }
