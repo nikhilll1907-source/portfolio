@@ -1,25 +1,25 @@
 {
   "username": "Nikhil_kumar26",
   "profileUrl": "https://leetcode.com/u/Nikhil_kumar26/",
-  "totalSolved": 854,
+  "totalSolved": 855,
   "easySolved": 302,
   "mediumSolved": 496,
-  "hardSolved": 56,
+  "hardSolved": 57,
   "totalQuestions": {
     "all": 4152,
     "easy": 982,
     "medium": 2166,
     "hard": 1004
   },
-  "ranking": 59745,
+  "ranking": 59580,
   "contestRating": 1656.5,
   "contestGlobalRanking": 159501,
   "contestsAttended": 36,
-  "javaSolved": 833,
+  "javaSolved": 834,
   "languageStats": [
     {
       "languageName": "Java",
-      "problemsSolved": 833
+      "problemsSolved": 834
     },
     {
       "languageName": "MySQL",
@@ -29,7 +29,6 @@
   "streak": 42,
   "totalActiveDays": 229,
   "submissionCalendar": {
-    "1766448000": 5,
     "1766534400": 1,
     "1767052800": 1,
     "1767398400": 4,
@@ -257,9 +256,17 @@
     "1797465600": 3,
     "1797638400": 2,
     "1797724800": 8,
-    "1797897600": 1
+    "1797897600": 1,
+    "1797984000": 1
   },
   "recentSubmissions": [
+    {
+      "id": "2223170586",
+      "title": "Total Appeal of A String",
+      "titleSlug": "total-appeal-of-a-string",
+      "timestamp": 1798015889,
+      "lang": "java"
+    },
     {
       "id": "2222461574",
       "title": "Minimum Deletions for At Most K Distinct Characters",
@@ -322,15 +329,8 @@
       "titleSlug": "roman-to-integer",
       "timestamp": 1797502332,
       "lang": "java"
-    },
-    {
-      "id": "2219060367",
-      "title": "Integer to Roman",
-      "titleSlug": "integer-to-roman",
-      "timestamp": 1797501834,
-      "lang": "java"
     }
   ],
-  "lastUpdated": "2026-12-22T18:43:51.294Z",
+  "lastUpdated": "2026-12-23T18:38:34.441Z",
   "source": "leetcode-graphql"
 }
