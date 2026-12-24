@@ -11,10 +11,10 @@
     "medium": 2166,
     "hard": 1004
   },
-  "ranking": 59580,
-  "contestRating": 1656.5,
-  "contestGlobalRanking": 159501,
-  "contestsAttended": 36,
+  "ranking": 59621,
+  "contestRating": 1670.3,
+  "contestGlobalRanking": 148544,
+  "contestsAttended": 37,
   "javaSolved": 834,
   "languageStats": [
     {
@@ -27,9 +27,8 @@
     }
   ],
   "streak": 42,
-  "totalActiveDays": 229,
+  "totalActiveDays": 228,
   "submissionCalendar": {
-    "1766534400": 1,
     "1767052800": 1,
     "1767398400": 4,
     "1767484800": 10,
@@ -331,6 +330,6 @@
       "lang": "java"
     }
   ],
-  "lastUpdated": "2026-12-23T18:38:34.441Z",
+  "lastUpdated": "2026-12-24T18:17:01.125Z",
   "source": "leetcode-graphql"
 }
