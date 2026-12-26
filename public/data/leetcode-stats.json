@@ -1,8 +1,8 @@
 {
   "username": "Nikhil_kumar26",
   "profileUrl": "https://leetcode.com/u/Nikhil_kumar26/",
-  "totalSolved": 855,
-  "easySolved": 302,
+  "totalSolved": 856,
+  "easySolved": 303,
   "mediumSolved": 496,
   "hardSolved": 57,
   "totalQuestions": {
@@ -11,15 +11,15 @@
     "medium": 2166,
     "hard": 1004
   },
-  "ranking": 59657,
+  "ranking": 59497,
   "contestRating": 1670.3,
   "contestGlobalRanking": 148544,
   "contestsAttended": 37,
-  "javaSolved": 834,
+  "javaSolved": 835,
   "languageStats": [
     {
       "languageName": "Java",
-      "problemsSolved": 834
+      "problemsSolved": 835
     },
     {
       "languageName": "MySQL",
@@ -27,7 +27,7 @@
     }
   ],
   "streak": 42,
-  "totalActiveDays": 228,
+  "totalActiveDays": 229,
   "submissionCalendar": {
     "1767052800": 1,
     "1767398400": 4,
@@ -256,9 +256,17 @@
     "1797638400": 2,
     "1797724800": 8,
     "1797897600": 1,
-    "1797984000": 1
+    "1797984000": 1,
+    "1798243200": 2
   },
   "recentSubmissions": [
+    {
+      "id": "2224907258",
+      "title": "Toggle Light Bulbs",
+      "titleSlug": "toggle-light-bulbs",
+      "timestamp": 1798259832,
+      "lang": "java"
+    },
     {
       "id": "2223170586",
       "title": "Total Appeal of A String",
@@ -321,15 +329,8 @@
       "titleSlug": "check-if-string-is-a-prefix-of-array",
       "timestamp": 1797655312,
       "lang": "java"
-    },
-    {
-      "id": "2219065914",
-      "title": "Roman to Integer",
-      "titleSlug": "roman-to-integer",
-      "timestamp": 1797502332,
-      "lang": "java"
     }
   ],
-  "lastUpdated": "2026-12-25T18:18:03.573Z",
+  "lastUpdated": "2026-12-26T17:17:47.742Z",
   "source": "leetcode-graphql"
 }
