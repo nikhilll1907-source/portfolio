@@ -1,8 +1,8 @@
 {
   "username": "Nikhil_kumar26",
   "profileUrl": "https://leetcode.com/u/Nikhil_kumar26/",
-  "totalSolved": 856,
-  "easySolved": 303,
+  "totalSolved": 857,
+  "easySolved": 304,
   "mediumSolved": 496,
   "hardSolved": 57,
   "totalQuestions": {
@@ -11,15 +11,15 @@
     "medium": 2168,
     "hard": 1005
   },
-  "ranking": 59497,
+  "ranking": 59333,
   "contestRating": 1670.3,
   "contestGlobalRanking": 148544,
   "contestsAttended": 37,
-  "javaSolved": 835,
+  "javaSolved": 836,
   "languageStats": [
     {
       "languageName": "Java",
-      "problemsSolved": 835
+      "problemsSolved": 836
     },
     {
       "languageName": "MySQL",
@@ -27,7 +27,7 @@
     }
   ],
   "streak": 42,
-  "totalActiveDays": 229,
+  "totalActiveDays": 230,
   "submissionCalendar": {
     "1767052800": 1,
     "1767398400": 4,
@@ -257,9 +257,17 @@
     "1797724800": 8,
     "1797897600": 1,
     "1797984000": 1,
-    "1798243200": 2
+    "1798243200": 2,
+    "1798329600": 1
   },
   "recentSubmissions": [
+    {
+      "id": "2225757934",
+      "title": "Traffic Signal Color",
+      "titleSlug": "traffic-signal-color",
+      "timestamp": 1798356965,
+      "lang": "java"
+    },
     {
       "id": "2224907258",
       "title": "Toggle Light Bulbs",
@@ -322,15 +330,8 @@
       "titleSlug": "total-character-score",
       "timestamp": 1797734101,
       "lang": "java"
-    },
-    {
-      "id": "2220195740",
-      "title": "Check If String Is a Prefix of Array",
-      "titleSlug": "check-if-string-is-a-prefix-of-array",
-      "timestamp": 1797655312,
-      "lang": "java"
     }
   ],
-  "lastUpdated": "2026-12-27T04:13:21.377Z",
+  "lastUpdated": "2026-12-27T17:45:58.615Z",
   "source": "leetcode-graphql"
 }
