@@ -1,9 +1,9 @@
 {
   "username": "Nikhil_kumar26",
   "profileUrl": "https://leetcode.com/u/Nikhil_kumar26/",
-  "totalSolved": 857,
+  "totalSolved": 859,
   "easySolved": 304,
-  "mediumSolved": 496,
+  "mediumSolved": 498,
   "hardSolved": 57,
   "totalQuestions": {
     "all": 4156,
@@ -11,15 +11,15 @@
     "medium": 2168,
     "hard": 1005
   },
-  "ranking": 59333,
+  "ranking": 58960,
   "contestRating": 1670.3,
   "contestGlobalRanking": 148544,
   "contestsAttended": 37,
-  "javaSolved": 836,
+  "javaSolved": 838,
   "languageStats": [
     {
       "languageName": "Java",
-      "problemsSolved": 836
+      "problemsSolved": 838
     },
     {
       "languageName": "MySQL",
@@ -27,7 +27,7 @@
     }
   ],
   "streak": 42,
-  "totalActiveDays": 230,
+  "totalActiveDays": 231,
   "submissionCalendar": {
     "1767052800": 1,
     "1767398400": 4,
@@ -258,9 +258,24 @@
     "1797897600": 1,
     "1797984000": 1,
     "1798243200": 2,
-    "1798329600": 1
+    "1798329600": 1,
+    "1798416000": 5
   },
   "recentSubmissions": [
+    {
+      "id": "2226381826",
+      "title": "Longest Fibonacci Subarray",
+      "titleSlug": "longest-fibonacci-subarray",
+      "timestamp": 1798438401,
+      "lang": "java"
+    },
+    {
+      "id": "2226372849",
+      "title": "Minimum Lights to Illuminate a Road",
+      "titleSlug": "minimum-lights-to-illuminate-a-road",
+      "timestamp": 1798437651,
+      "lang": "java"
+    },
     {
       "id": "2225757934",
       "title": "Traffic Signal Color",
@@ -316,22 +331,8 @@
       "titleSlug": "count-good-arrays",
       "timestamp": 1797738112,
       "lang": "java"
-    },
-    {
-      "id": "2220902907",
-      "title": "Sum of Subarray Extremum Ratios III",
-      "titleSlug": "sum-of-subarray-extremum-ratios-iii",
-      "timestamp": 1797736785,
-      "lang": "java"
-    },
-    {
-      "id": "2220849843",
-      "title": "Total Character Score",
-      "titleSlug": "total-character-score",
-      "timestamp": 1797734101,
-      "lang": "java"
     }
   ],
-  "lastUpdated": "2026-12-27T17:45:58.615Z",
+  "lastUpdated": "2026-12-28T21:57:33.176Z",
   "source": "leetcode-graphql"
 }
