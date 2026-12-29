@@ -6,12 +6,12 @@
   "mediumSolved": 498,
   "hardSolved": 57,
   "totalQuestions": {
-    "all": 4156,
+    "all": 4157,
     "easy": 983,
     "medium": 2168,
-    "hard": 1005
+    "hard": 1006
   },
-  "ranking": 58960,
+  "ranking": 59001,
   "contestRating": 1670.3,
   "contestGlobalRanking": 148544,
   "contestsAttended": 37,
@@ -334,6 +334,6 @@
       "lang": "java"
     }
   ],
-  "lastUpdated": "2026-12-29T05:52:02.862Z",
+  "lastUpdated": "2026-12-29T19:36:42.878Z",
   "source": "leetcode-graphql"
 }
