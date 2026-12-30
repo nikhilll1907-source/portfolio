@@ -1,8 +1,8 @@
 {
   "username": "Nikhil_kumar26",
   "profileUrl": "https://leetcode.com/u/Nikhil_kumar26/",
-  "totalSolved": 859,
-  "easySolved": 304,
+  "totalSolved": 860,
+  "easySolved": 305,
   "mediumSolved": 498,
   "hardSolved": 57,
   "totalQuestions": {
@@ -11,15 +11,15 @@
     "medium": 2168,
     "hard": 1006
   },
-  "ranking": 59001,
+  "ranking": 58850,
   "contestRating": 1670.3,
   "contestGlobalRanking": 148544,
   "contestsAttended": 37,
-  "javaSolved": 838,
+  "javaSolved": 839,
   "languageStats": [
     {
       "languageName": "Java",
-      "problemsSolved": 838
+      "problemsSolved": 839
     },
     {
       "languageName": "MySQL",
@@ -29,7 +29,6 @@
   "streak": 42,
   "totalActiveDays": 232,
   "submissionCalendar": {
-    "1767052800": 1,
     "1767398400": 4,
     "1767484800": 10,
     "1767657600": 6,
@@ -260,9 +259,17 @@
     "1798243200": 2,
     "1798329600": 1,
     "1798416000": 5,
-    "1798502400": 1
+    "1798502400": 1,
+    "1798588800": 2
   },
   "recentSubmissions": [
+    {
+      "id": "2227875675",
+      "title": "Kth Distinct String in an Array",
+      "titleSlug": "kth-distinct-string-in-an-array",
+      "timestamp": 1798608206,
+      "lang": "java"
+    },
     {
       "id": "2226381826",
       "title": "Longest Fibonacci Subarray",
@@ -325,15 +332,8 @@
       "titleSlug": "sum-of-subarray-ranges",
       "timestamp": 1797748636,
       "lang": "java"
-    },
-    {
-      "id": "2220924893",
-      "title": "Count Good Arrays",
-      "titleSlug": "count-good-arrays",
-      "timestamp": 1797738112,
-      "lang": "java"
     }
   ],
-  "lastUpdated": "2026-12-29T19:36:42.878Z",
+  "lastUpdated": "2026-12-30T23:36:11.890Z",
   "source": "leetcode-graphql"
 }
