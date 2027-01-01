@@ -11,9 +11,9 @@
     "medium": 2168,
     "hard": 1006
   },
-  "ranking": 58904,
+  "ranking": 58945,
   "contestRating": 1670.3,
-  "contestGlobalRanking": 148544,
+  "contestGlobalRanking": 149059,
   "contestsAttended": 37,
   "javaSolved": 839,
   "languageStats": [
@@ -336,6 +336,6 @@
       "lang": "java"
     }
   ],
-  "lastUpdated": "2027-01-01T05:17:48.784Z",
+  "lastUpdated": "2027-01-01T19:25:43.901Z",
   "source": "leetcode-graphql"
 }
