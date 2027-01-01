@@ -27,7 +27,7 @@
     }
   ],
   "streak": 42,
-  "totalActiveDays": 233,
+  "totalActiveDays": 234,
   "submissionCalendar": {
     "1767398400": 4,
     "1767484800": 10,
@@ -261,9 +261,17 @@
     "1798416000": 5,
     "1798502400": 1,
     "1798588800": 2,
-    "1798675200": 2
+    "1798675200": 2,
+    "1798761600": 1
   },
   "recentSubmissions": [
+    {
+      "id": "2229199093",
+      "title": "First Bad Version",
+      "titleSlug": "first-bad-version",
+      "timestamp": 1798776974,
+      "lang": "java"
+    },
     {
       "id": "2228515025",
       "title": "Find Center of Star Graph",
@@ -326,15 +334,8 @@
       "titleSlug": "count-subarrays-with-exactly-two-equal-endpoints",
       "timestamp": 1797776282,
       "lang": "java"
-    },
-    {
-      "id": "2221184561",
-      "title": "Sum of Subarray Extremum Ratios I",
-      "titleSlug": "sum-of-subarray-extremum-ratios-i",
-      "timestamp": 1797770481,
-      "lang": "java"
     }
   ],
-  "lastUpdated": "2026-12-31T19:29:35.280Z",
+  "lastUpdated": "2027-01-01T05:17:48.784Z",
   "source": "leetcode-graphql"
 }
